@@ -1,3 +1,9 @@
+### source-insight-vim.git Clone 및 설치
+    $ git clone https://github.com/geekan/source-insight-vim.git
+    $ sudo chmod -R a+x source-insight-vim/
+    $ ./source-insight-vim/install.sh
+설치하고나면, home 디렉토리에 .vimrc, .a.vimrc 등 vim 설정 파일들이 생긴다
+
 ###  VIM파일 가져오기
     $ git clone https://github.com/Lee-dong-ho/vim.git
     $ cd vim
